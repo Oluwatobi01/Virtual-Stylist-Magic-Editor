@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Stylist & Magic Editor",
+  "description": "Upload a clothing item to get AI-curated outfits (Casual, Business, Night Out) and edit them with natural language prompts.",
+  "requestFramePermissions": []
+}
